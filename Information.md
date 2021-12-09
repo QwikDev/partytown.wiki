@@ -51,17 +51,6 @@ First thing you'll notice is that there's no async/await, promise or callback. I
 
 Additionally, data passed between the main thread and web worker must be [serializable](https://en.wikipedia.org/wiki/Serialization). Partytown automatically handles the serializing and deserializing of data passed between threads.
 
-### Sandboxing
-
-Third-party scripts are often a black-box with large amounts of code. What's buried within the obfuscated code is difficult to tell. It's minified for good reason, but regardless it becomes very difficult to understand what third-party scripts are executing on _your_ site and _your_ user's devices.
-
-Partytown on the other hand, is able to isolate and sandbox third-party scripts within a web worker, and allow, or deny, access to main thread APIs. This includes cookies, localStorage, or the entire document. Because the code is executed within the worker, and their access to the main thread _must_ go through the proxy, Partytown is able to give developers control over what the scripts that can execute.
-
-Essentially, Partytown lets you:
-
-- Isolate third-party scripts within a sandbox ([web worker](https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API)).
-- Configure which browser APIs specific scripts can, and cannot, execute.
-- Option to log API calls and passed in arguments in order to give better insight as to what the scripts are doing.
 
 #### Partytown Debug Logs
 
@@ -93,29 +82,6 @@ Below are just a few examples of third-party scripts that might be a good candid
 - [Hubspot](https://www.hubspot.com/)
 - [Segment](https://segment.com/)
 - [Amplitude](https://amplitude.com/)
-
-### How Does It Work?
-
-[How Partytown's Sync Communication Works](https://dev.to/adamdbradley/how-partytown-s-sync-communication-works-4244)
-
-Partytown relies on [Web Workers](https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API), [Service Workers](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API), [JavaScript Proxies](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Proxy), and a communication layer between them all.
-
-1. Scripts are disabled from running on the main thread by using the `type="text/partytown"` attribute on the `<script/>` tag.
-1. Service worker creates an `onfetch` handler to intercept specific requests.
-1. Web worker is given the scripts to execute within the worker thread.
-1. Web worker creates JavaScript Proxies to replicate and forward calls to the main thread APIs (such as DOM operations).
-1. Any call to the JS proxy uses [_synchronous_ XHR](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/Synchronous_and_Asynchronous_Requests#example_http_synchronous_request) requests.
-1. Service worker intercepts requests, then is able to asynchronously communicate with the main thread.
-1. When the service worker receives the results from the main thread, it responds to the web worker's request.
-1. From the point of view of code executing on the web worker, everything was synchronous, and each call to the document was blocking.
-
-#### What About Atomics?
-
-Partytown will use [Atomics](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Atomics) when they're enabled by the browser.
-
-To enable Atomics communication, the browser's [crossOriginIsolated](https://developer.mozilla.org/en-US/docs/Web/API/crossOriginIsolated) boolean must be `true`. More details can be found at [Making your website "cross-origin isolated" using COOP and COEP](https://web.dev/coop-coep/).
-
-More research needs to be done to better document and understand how to best enable Atomics. If you're interested in helping, please ping us in the [Partytown Discord](https://discord.gg/hbuEtxdEZ3). ⚛️
 
 ### Browser Features And Fallback
 
