@@ -61,13 +61,6 @@ First thing you'll notice is that there's no async/await, promise or callback. I
 
 Additionally, data passed between the main thread and web worker must be [serializable](https://en.wikipedia.org/wiki/Serialization). Partytown automatically handles the serializing and deserializing of data passed between threads.
 
-
-#### Partytown Debug Logs
-
-With debug and logging enabled, below is an example of the Partytown logs showing all calls, getters and setters:
-
-![Partytown Console Logs](https://user-images.githubusercontent.com/452425/131688576-e207cb15-7ce5-4009-a358-3e3093d51957.png)
-
 ## Trade-Offs
 
 Nothing is without trade-offs. Using Partytown to orchestrate third-party scripts vs adding them to your pages has the following considerations to keep in mind:
@@ -93,7 +86,7 @@ Below are just a few examples of third-party scripts that might be a good candid
 - [Segment](https://segment.com/)
 - [Amplitude](https://amplitude.com/)
 
-### Browser Features And Fallback
+## Browser Features And Fallback
 
 - [Web Worker](https://caniuse.com/webworkers)
 - [Service Worker](https://caniuse.com/serviceworkers)
