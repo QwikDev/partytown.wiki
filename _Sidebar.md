@@ -5,6 +5,7 @@
 - [Configuration](Configuration)
 - [Proxying Requests](Proxying-Requests)
 - [Forwarding Events and Triggers](Forwarding-Events-and-Triggers)
+- [Integrating Services](Integrating-Services)
 - [Sandboxing](Sandboxing)
 - [Debugging](Debugging)
 - [Enabling Atomics](Enabling-Atomics)
