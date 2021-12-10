@@ -4,12 +4,29 @@ That said, below are some examples of commonly used scripts, and their helper fu
 
 ## Facebook Pixel
 
-### React Facebook Pixel
+#### React Facebook Pixel
 
-### Vanilla Facebook Pixel
+```jsx
+import { FacebookPixel } from '@builder.io/partytown/react';
+
+export function MyCmp() {
+  return (
+    <FacebookPixel pixelId={"MY-PIXEL-ID"} />
+  );
+}
+```
+
 
 ## Google Tag Manager
 
-### React Google Tag Manager Pixel
+#### React Google Tag Manager
 
-### Vanilla FGoogle Tag ManagerPixel
+```jsx
+import { GoogleTagManager } from '@builder.io/partytown/react';
+
+export function MyCmp() {
+  return (
+    <GoogleTagManager containerId={"GTM-XXXXXX"} />
+  );
+}
+```
