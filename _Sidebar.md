@@ -2,6 +2,8 @@
 
 - [Introduction](home)
 - [How Does It Work?](How-Does-It-Work%3F)
+  - [Service Worker](How-Does-It-Work%3F#service-worker)
+  - [Atomics](How-Does-It-Work%3F#atomics)
 - [Configuration](Configuration)
 - [Sandboxing](Sandboxing)
 - [Proxying Requests](Proxying-Requests)
