@@ -12,7 +12,7 @@ However, because Partytown requests the scripts using [fetch()](https://develope
 
 Many third-party scripts already provide the correct CORS headers, but not all do. For services that do not add the correct headers, then a proxy must be used in order to provide the CORS headers. 
 
-## CORS Response Header
+#### CORS Response Header
 
 ```
 Access-Control-Allow-Origin: *
