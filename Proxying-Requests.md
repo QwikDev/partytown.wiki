@@ -22,13 +22,29 @@ Access-Control-Allow-Origin: *
 
 When executed from within Partytown, every URL is resolved by Partytown, which also gives users the ability to inspect and modify any and every URL being resolved. The `resolveUrl()` config can be used to check for a specific URL, and optionally return the proxied URL instead. For example, in the code below we're checking if the URL to be resolved is for Google Analytics, and if so, return a different proxy URL.
 
+### React `<Partytown/> Config Example
+
+```jsx
+<Partytown 
+  resolveUrl={(url) => {
+    if (url.hostname === 'www.google-analytics.com') {
+      const proxyUrl = new URL('https://my-proxy-example.com/');
+      proxyUrl.searchParams.append('url', url);
+      return proxyUrl;
+    }
+  }} 
+/>
+```
+
+### Vanilla Config Example
+
 ```javascript
 partytown = {
   resolveUrl: function(url) {
     if (url.hostname === 'www.google-analytics.com') {
-      const proxyUrl = new URL('https://my-proxy-example.com/')
-      proxyUrl.searchParams.append('url', url)
-      return proxyUrl
+      const proxyUrl = new URL('https://my-proxy-example.com/');
+      proxyUrl.searchParams.append('url', url);
+      return proxyUrl;
     }
     return url;
   }
