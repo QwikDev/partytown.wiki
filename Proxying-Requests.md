@@ -1,6 +1,6 @@
 Often third-party scripts are added to the page by appending a script tag, such as:
 
-```
+```javascript
 var script = document.createElement('script');
 script.url = 'http://some-third-party-script.com/tracking.js';
 document.head.appendChild(script);
