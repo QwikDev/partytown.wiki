@@ -26,6 +26,16 @@ Partytown is only enabled for specific scripts when they have the `type="text/pa
 1. Prevent the main thread from executing the script.
 2. Provides a selector for Partytown to query, such as `document.querySelectorAll('script[type="text/partytown"]')`
 
+### Adding Partytown Attribute
+
+Below is an example of adding the `type="text/partytown"` attribute to an existing `<script>`.
+
+```diff
+- <script>...</script>
++ <script type="text/partytown">...</script>
+```
+
+
 ## Service Worker
 
 1. Scripts are disabled from running on the main thread by using the `type="text/partytown"` attribute on the `<script/>` tag.
