@@ -7,7 +7,7 @@
   - [Trade-Offs](home#trade-offs)
   - [Use-Cases](home#use-cases)
 - [How Does It Work?](How-Does-It-Work%3F)
-  - [Designating Scripts For The Web Worker](How-Does-It-Work%3F#designating-scripts-for-the-web-worker)
+  - [Designating Web Worker Scripts](How-Does-It-Work%3F#designating-web-worker-scripts)
   - [Service Worker](How-Does-It-Work%3F#service-worker)
   - [Atomics](How-Does-It-Work%3F#atomics)
 - [Configuration](Configuration)
