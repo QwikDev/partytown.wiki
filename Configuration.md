@@ -1,3 +1,5 @@
+Partytown does not require a config for it to work, however a config can be set to change the defaults. At the lowest level, it's configured by setting the `window.partytown = {...}` object before the Partytown snippet script. However, higher-level integrations, such as the `<Partytown/>` component found in `@builder.io/partytown/react`, should provide utilities to make setting the config easier
+
 | Config Property         | Description                                                                            |
 | ----------------------- | -------------------------------------------------------------------------------------- |
 | `debug`                 | When set to `true`, Partytown scripts are not inlined and not minified.                |
@@ -10,3 +12,22 @@
 | `logScriptExecution`    | Log script executions (debug mode required)                                            |
 | `logSendBeaconRequests` | Log navigator.sendBeacon() requests (debug mode required)                              |
 | `logStackTraces`        | Log stack traces (debug mode required)                                                 |
+
+## Vanilla Config
+
+What we mean by "vanilla config", is that the Partytown config can be set without any higher-level integration. Below is an example of setting the `debug` config. Notice that the config script tag is _before_ the Partytown snippet script. Additionally, the config or snippet scripts should _NOT_ contain the `type="text/partytown"` attribute (this small amount of JavaScript we need to run on the main thread to initialize everything).
+
+```html
+<html>
+  <head>
+    <title>Vanilla Config Example</title>
+    <script>
+      partytown = {
+        debug: true
+      };
+    </script>
+    <script>/* Inlined Partytown Snippet */</script>
+  </head>
+  <body>...</body>
+</html>
+```
