@@ -44,7 +44,7 @@ Partytown's philosophy is that the main thread should be dedicated to your code,
 
 > If you're looking to run _your_ app within a web worker, we recommend the [WorkerDom](https://github.com/ampproject/worker-dom) project.
 
-## Browser Window And DOM Access
+## Window And DOM Access
 
 Traditionally, communicating between the main thread and worker thread _must_ be [asynchronous](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Concepts). Meaning that for the two threads to communicate, they cannot use blocking calls.
 
