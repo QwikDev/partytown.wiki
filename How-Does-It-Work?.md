@@ -17,7 +17,7 @@ Partytown relies on [Web Workers](https://developer.mozilla.org/en-US/docs/Web/A
 
 There are currently two ways to communicate synchronously between the web worker and main thread, and that's sync xhr requests combined with Service Workers, and Atomics.
 
-## Designating Scripts For The Web Worker
+## Designating Web Worker Scripts
 
 It's important to note that Partytown does not automatically move all scripts to the web worker, but prefers an opt-in approach. Meaning, it's best that the developer can pick and choose exactly which scripts should use Partytown, while all the others would go unchanged.
 
