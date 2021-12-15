@@ -2,7 +2,7 @@ Partytown does not require a config for it to work, however a config can be set 
 
 | Config Property         | Description                                                                            |
 | ----------------------- | -------------------------------------------------------------------------------------- |
-| `debug`                 | When `true`, Partytown scripts are not inlined and not minified.                |
+| `debug`                 | When `true`, Partytown scripts are not inlined and not minified. See the [Debugging](https://github.com/BuilderIO/partytown/wiki/Debugging) docs on how to enable more logging. |
 | `forward`               | An array of strings representing function calls on the main thread to forward to the web worker. See [Forwarding Events and Triggers](https://github.com/BuilderIO/partytown/wiki/Forwarding-Events-and-Triggers) for more info. |
 | `lib`                   | Path where the Partytown library can be found on the server. Default is `/~partytown/` |
 | `logCalls`              | Log method calls (debug mode required)                                                 |
