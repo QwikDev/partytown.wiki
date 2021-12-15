@@ -1,6 +1,6 @@
 Partytown does not require a config for it to work, however a config can be set to change the defaults. At the lowest level, it's configured by setting the `window.partytown = {...}` object before the Partytown snippet script. However, higher-level integrations, such as the `<Partytown/>` component found in `@builder.io/partytown/react`, should provide utilities to make setting the config easier
 
-| Config Property         | Description                                                                            |
+| Config                  | Description                                                                            |
 | ----------------------- | -------------------------------------------------------------------------------------- |
 | `debug`                 | When `true`, Partytown scripts are not inlined and not minified. See the [Debugging](https://github.com/BuilderIO/partytown/wiki/Debugging) docs on how to enable more logging. |
 | `forward`               | An array of strings representing function calls on the main thread to forward to the web worker. See [Forwarding Events and Triggers](https://github.com/BuilderIO/partytown/wiki/Forwarding-Events-and-Triggers) for more info. |
