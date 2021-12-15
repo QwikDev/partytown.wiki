@@ -6,6 +6,7 @@
   - [Web Workers](home#web-workers)
   - [Window And DOM Access](home#window-and-dom-access)
   - [Trade-Offs](home#trade-offs)
+  - [Use-Cases](home#use-cases)
 - [How Does It Work?](How-Does-It-Work%3F)
   - [Service Worker](How-Does-It-Work%3F#service-worker)
   - [Atomics](How-Does-It-Work%3F#atomics)
