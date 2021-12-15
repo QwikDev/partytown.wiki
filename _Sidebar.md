@@ -1,6 +1,11 @@
 ## Partytown 🎉
 
 - [Introduction](home)
+  - [Third-Party Scripts](home#negative-impacts-from-third-party-scripts)
+  - [Goals](home#goals)
+  - [Web Workers](home#web-workers)
+  - [Window And DOM Access](home#window-and-dom-access)
+  - [Trade-Offs](home#trade-offs)
 - [How Does It Work?](How-Does-It-Work%3F)
   - [Service Worker](How-Does-It-Work%3F#service-worker)
   - [Atomics](How-Does-It-Work%3F#atomics)
