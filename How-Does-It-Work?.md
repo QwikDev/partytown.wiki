@@ -17,6 +17,15 @@ Partytown relies on [Web Workers](https://developer.mozilla.org/en-US/docs/Web/A
 
 There are currently two ways to communicate synchronously between the web worker and main thread, and that's sync xhr requests combined with Service Workers, and Atomics.
 
+## Enabling Scripts
+
+It's important to note that Partytown does not automatically move all scripts to the web worker, but prefers an opt-in approach. Meaning, it's best that the developer can pick and choose exactly which scripts should use Partytown, while all the others would go unchanged.
+
+Partytown is only enabled for specific scripts when they have the `type="text/partytown"` attributes. This attribute does two things:
+
+1. Prevent the main thread from executing the script.
+2. Provides a selector for Partytown to query, such as `document.querySelectorAll('script[type="text/partytown"]')`
+
 ## Service Worker
 
 1. Scripts are disabled from running on the main thread by using the `type="text/partytown"` attribute on the `<script/>` tag.
