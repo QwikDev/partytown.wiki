@@ -1,28 +1,37 @@
-The distribution comes with multiple files:
+Partytown is distributed from [@builder.io/partytown](https://www.npmjs.com/package/@builder.io/partytown) using NPM. Within the distribution there are a few directories, each with their own purpose.
 
-- `/~partytown/partytown.js`
+```bash
+@builder.io/partytown/
+├── integration/
+├── lib/
+├── react/
+└── utils/
+```
 
-  - The initial script to be loaded on the main thread.
-  - Minified and property renamed.
-  - Console logs removed.
-  - Contents of `partytown.js` could be inlined in the HTML instead to reduce an extra HTTP request.
-  - Loads:
-    - `partytown-sw.js`: Minified service worker with inlined sandbox and web worker.
+## `@builder.io/partytown/lib/`
 
-- `/~partytown/debug/partytown.js`
+The `lib` directory contains the static files that should be hosted from the same [origin](https://developer.mozilla.org/en-US/docs/Glossary/Origin) as the website. Hosting from the same origin is a requirement of the [service worker scope](https://developer.mozilla.org/en-US/docs/Web/API/ServiceWorkerRegistration/scope). The `lib` static files are minified and meant for production use.
 
-  - Debug version of `/~partytown/partytown.js`.
-  - Additional request for sandbox and web worker.
-  - Not minified.
-  - Includes console logs.
-  - Loads other debug library scripts.
-  - Not meant for production, but useful to inspect what scripts are up to.
-  - Loads:
-    - `debug/partytown-sw.js`: Service worker with separate sandbox request.
-    - `debug/partytown-sandbox.js`: Sandbox with separate web worker request.
-    - `debug/partytown-ww.js`: Web worker as separate file, not inlined.
+```bash
+@builder.io/partytown/lib/
+├── partytown-sandbox-atomics.html
+├── partytown-sw.js
+└── partytown.js
+```
 
-- `/~partytown/partytown-snippet.js`
+The `partyown.js` file must be in the `<head>` before all other third-party scripts, and should _not_ have the `async` or `defer` attributes. Because the script must be executed immediately, and since it's such a small file, it's always preferred to inline the `partytown.js` script content, rather than it being an additional http request.
 
-  - The same snippet code which should be copy and pasted into the head.
-  - Provided for reference only.
+### `lib/debug` directory
+
+The `lib/debug` directory has the same purpose as the `lib`, but instead will console log more information, files themselves are not minified.  Additionally, you'll notice there are more debug files than the production lib files, and that's because the lib files inline many scripts. For example, the web worker script is inlined, rather than being a separate request. The `lib/debug` files are not meant to be used in production. See the [Partytown Configuration](https://github.com/BuilderIO/partytown/wiki/Configuration) docs on how to enable debug mode.
+
+```bash
+@builder.io/partytown/lib/debug/
+├── partytown-sandbox-atomics.html
+├── partytown-sandbox-atomics.js
+├── partytown-sandbox-sw.js
+├── partytown-sw.js
+├── partytown-ww-atomics.js
+├── partytown-ww-sw.js
+└── partytown.js
+```
