@@ -13,3 +13,4 @@
 - [Debugging](Debugging)
 - [Enabling Atomics](Enabling-Atomics)
 - [Distribution](Distribution)
+- [Browser Support](Browser-Support)
