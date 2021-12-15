@@ -31,3 +31,5 @@ Example enabling debugging and logging all setters:
   <body>...</body>
 </html>
 ```
+
+Please see the [debug file docs](https://github.com/BuilderIO/partytown/wiki/Distribution#libdebug) more information about the distribution.
