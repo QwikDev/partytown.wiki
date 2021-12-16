@@ -31,7 +31,7 @@ Notice the forward configs are just strings, not actual objects. We're using str
 
 ### React Forward Property
 
-Above is a low-level configuration, however, the `<Partytown/>` component fond in `@builder.io/partytown/react` provides the `forward` property.
+Above is a low-level configuration, however, the `<Partytown/>` component found in `@builder.io/partytown/react` provides the `forward` property.
 
 ```jsx
 <Partytown forward={['dataLayer.push', 'fbq']} />
