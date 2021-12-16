@@ -16,7 +16,7 @@ However, since GTM and Facebook Pixel were actually loaded in the web worker, th
 
 ## Forward Config
 
-The `forward` property is an array of string, with each string representing a variable that should be patched on `window`. Below is a vanilla example of setting up the forwarding for [Google Tag Manager](https://developers.google.com/tag-manager/devguide) and [Facebook Pixel Events](https://www.facebook.com/business/help/952192354843755?id=1205376682832142). 
+The `forward` property is an array of strings, with each string representing a variable that should be patched on `window`. Below is a vanilla example of setting up the forwarding for [Google Tag Manager](https://developers.google.com/tag-manager/devguide) and [Facebook Pixel Events](https://www.facebook.com/business/help/952192354843755?id=1205376682832142). 
 
 ```html
 <script>
