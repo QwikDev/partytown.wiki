@@ -37,7 +37,7 @@ Above is a low-level configuration, however, the `<Partytown/>` component found 
 <Partytown forward={['dataLayer.push', 'fbq']} />
 ```
 
-> Note that the React integration components will already add the forward configs to the Partytown library.
+> Note that the React integration components, such as <GoogleTagManager/> and <FacebookPixel/> will already add the forward configs to the Partytown library.
 
 ## Common Services
 
