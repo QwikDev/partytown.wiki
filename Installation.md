@@ -9,7 +9,7 @@ Below are the install steps:
 1. [Add Partytown snippet to the `<head>`](https://github.com/BuilderIO/partytown/wiki/Installation#add-partytown-snippet-to-the-head)
     1. [React](https://github.com/BuilderIO/partytown/wiki/Installation#react)
 1. [Copy Partytown library files](https://github.com/BuilderIO/partytown/wiki/Installation#copy-partytown-library-files)
-    1. 
+    1. [Webpack](https://github.com/BuilderIO/partytown/wiki/Installation#webpack)
 
 ## Install NPM package
 
