@@ -26,9 +26,9 @@ Add the `type="text/partytown"` attribute to each individual third-party script 
 
 ## Add Partytown snippet to the `<head>`
 
-How the Partytown snippet script is added to the `<head>` is different for every website. While the script could be an external request, we recommend to inline the script instead since it's so small, and it's better for performance. You can find the `partytown.js` script within `@builder.io/partytown/lib`.
+How the Partytown snippet script is added to the `<head>` is different for every website. While the script could be an external request, we recommend to inline the script instead since it's so small, and it's better for performance. If you're using React, we recommend the `<Partytown/>` [React component](#React).
 
-See the [distribution](https://github.com/BuilderIO/partytown/wiki/Distribution) docs for more info on the `@builder.io/partytown` package files.
+You can find the `partytown.js` script within `@builder.io/partytown/lib`. See the [distribution](https://github.com/BuilderIO/partytown/wiki/Distribution) docs for more info on the `@builder.io/partytown` package files.
 
 ### React
 
