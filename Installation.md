@@ -7,7 +7,7 @@ Below are the install steps:
 1. Install NPM package
 1. Add Partytown type attribute to Third-Party Scripts
 1. Add Partytown snippet to the `<head>`
-1. Copy Partytown Library files
+1. Copy Partytown library files
 
 ## Install NPM package
 
@@ -54,12 +54,27 @@ const Home = () => {
 export default Home;
 ```
 
+## Copy Partytown library files
 
+The [@builder.io/partytown](https://www.npmjs.com/package/@builder.io/partytown) NPM package provides the static `lib` files that need to be served from your site. Since Partytown is using a service worker, these files must be served from the same origin as your site, and cannot be hosted from a CDN. Each site is different, and how the Partytown `lib` files are hosted depends on individual setup.
 
-## NPM
+The `/~partytown/` directory should serve the static files found within [@builder.io/partytown/lib](https://unpkg.com/browse/@builder.io/partytown/lib/). The quickest way is to copy the `lib` directory into a public `/~partytown` directory within your static server. Another option would be to set up a copy task within the project's bundler, or create a build step. 
 
-The [@builder.io/partytown](https://www.npmjs.com/package/@builder.io/partytown) NPM package provides the static `lib` files that need to be served from your site. 
+Below is an example of using [Webpack's copy plugin](https://webpack.js.org/plugins/copy-webpack-plugin/) to copy the source `lib` directory found in the [@builder.io/partytown](https://www.npmjs.com/package/@builder.io/partytown) package, to the `public/~partytown/` directory:
 
-```
-npm install @builder.io/partytown
+```js
+const CopyPlugin = require('copy-webpack-plugin');
+
+module.exports = {
+  plugins: [
+    new CopyPlugin({
+      patterns: [
+        {
+          from: path.join(__dirname, 'node_modules', '@builder.io', 'partytown', 'lib'),
+          to: path.join(__dirname, 'public', '~partytown'),
+        },
+      ],
+    }),
+  ],
+};
 ```
