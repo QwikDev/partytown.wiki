@@ -10,10 +10,26 @@ Partytown provides React components to make it easier to integrate into an exist
 npm install @builder.io/partytown
 ```
 
-The React integration can be found in the `@builder.io/partytown/react` submodule. The following is an example of including the `<Partytown/>` component in a Nextjs page:
+The React integration can be found in the `@builder.io/partytown/react` submodule. The following is an example of including the `<Partytown/>` component in a Nextjs page. Notice the `<Partytown/>` component is in the `<Head>`, and the example analytics script has the `type="text/partytown"` attribute.
 
 ```jsx
+import Head from "next/head";
+import { Partytown } from "@builder.io/partytown/react";
 
+const Home = () => {
+  return (
+    <>
+      <Head>
+        <title>My App</title>
+        <Partytown />
+        <script src="https://example.com/analytics.js" type="text/partytown"></script>
+      </Head>
+      <main>...</main>
+    </>
+  );
+};
+
+export default Home;
 ```
 
 ## NPM
