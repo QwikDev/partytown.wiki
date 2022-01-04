@@ -49,4 +49,4 @@ Partytown already comes with a few components for commonly used Services. Please
 | Freshpaint         | `"freshpaint.addPageviewProperties","freshpaint.identify","freshpaint.track"`            | [Docs](https://documentation.freshpaint.io/) |
 | Google Tag Manager | `"dataLayer.push"` | [Docs](https://developers.google.com/tag-manager/quickstart)                         |
 | Hubspot Tracking   | `"_hsq.push"`      | [Docs](https://developers.hubspot.com/docs/api/events/tracking-code)                 |
-| Intercom.          | `"Intercom"`       | [Docs](https://developers.intercom.com/installing-intercom/docs/intercom-javascript) |
+| Intercom           | `"Intercom"`       | [Docs](https://developers.intercom.com/installing-intercom/docs/intercom-javascript) |
