@@ -41,4 +41,9 @@ Note that the React integration components, such as `<GoogleTagManager/>` and `<
 
 ## Common Services
 
-Partytown already comes with configs for commonly used Services. Please see [Integrating Services](https://github.com/BuilderIO/partytown/wiki/Integrating-Services) before manually configuring the `forward` property.
+Partytown already comes with a few components for commonly used Services. Please see [Integrating Services](https://github.com/BuilderIO/partytown/wiki/Integrating-Services) before manually configuring the `forward` property.
+
+| Service            | Forward Config   | Docs                                                                               |
+|--------------------|------------------|------------------------------------------------------------------------------------|
+| Facebook Pixel.    | `fbq`            | [Docs](https://www.facebook.com/business/help/952192354843755?id=1205376682832142) |
+| Google Tag Manager | `dataLayer.push` | [Docs](https://developers.google.com/tag-manager/quickstart)                       |
