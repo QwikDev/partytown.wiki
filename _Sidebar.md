@@ -12,6 +12,7 @@
   - [Webpack](Installation#Webpack)
 - [Configuration](Configuration)
 - [Forwarding Events and Triggers](Forwarding-Events-and-Triggers)
+  - [Common Services](Forwarding-Events-and-Triggers#Common-Services)
 - [Sandboxing](Sandboxing)
 - [Proxying Requests](Proxying-Requests)
 - [Integrating Services](Integrating-Services)
