@@ -10,7 +10,7 @@ At its core, Partytown uses Service Workers or Atomics to do its synchronous com
 
 > Note: Atomics are still experimental, and also require specific server-side response headers for them to work. Please see the [Enabling Atomics](https://github.com/BuilderIO/partytown/wiki/Enabling-Atomics) section for more info.
 
-## Browser Support
+## Web API Feature Support
 
 - [Atomics](https://caniuse.com/mdn-javascript_builtins_atomics)
 - [Service Workers](https://caniuse.com/serviceworkers)
