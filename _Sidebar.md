@@ -7,7 +7,7 @@
   - [Trade-Offs](home#trade-offs)
   - [Use-Cases](home#use-cases)
 - [How Does It Work?](How-Does-It-Work%3F)
-- [Installation](Installation)
+- [Getting Started](Getting-Started)
   - [React](Installation#React)
   - [Webpack](Installation#Webpack)
 - [Configuration](Configuration)
