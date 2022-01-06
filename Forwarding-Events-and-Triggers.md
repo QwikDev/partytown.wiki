@@ -50,4 +50,5 @@ Partytown already comes with a few components for commonly used Services. Please
 | [Google Tag Manager](https://developers.google.com/tag-manager/quickstart)                    | `"dataLayer.push"` |
 | [Hubspot Tracking](https://developers.hubspot.com/docs/api/events/tracking-code)              | `"_hsq.push"`      |
 | [Intercom](https://developers.intercom.com/installing-intercom/docs/intercom-javascript)      | `"Intercom"`       |
-| [Klaviyo](https://developers.klaviyo.com/en/docs/javascript-api)                              | `"_learnq.push"`       |
+| [Klaviyo](https://developers.klaviyo.com/en/docs/javascript-api)                              | `"_learnq.push"`   |
+| [TikTok Pixel](https://ads.tiktok.com/marketing_api/docs?rid=959icq5stjr&id=1701890973258754) | `"ttq.track","ttq.page","ttq.load"` |
