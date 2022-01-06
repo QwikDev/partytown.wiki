@@ -47,6 +47,7 @@ Partytown already comes with a few components for commonly used Services. Please
 |--------------------|--------------------|
 | [Facebook Pixel](https://www.facebook.com/business/help/952192354843755?id=1205376682832142)  | `"fbq"`            |
 | [Freshpaint](https://documentation.freshpaint.io/)                                            | `"freshpaint.addPageviewProperties","freshpaint.identify","freshpaint.track"` |
-| [Google Tag Manager](https://developers.google.com/tag-manager/quickstart)                       | `"dataLayer.push"` |
-| [Hubspot Tracking](https://developers.hubspot.com/docs/api/events/tracking-code)                 | `"_hsq.push"`      |
-| [Intercom](https://developers.intercom.com/installing-intercom/docs/intercom-javascript)          | `"Intercom"`       |
+| [Google Tag Manager](https://developers.google.com/tag-manager/quickstart)                    | `"dataLayer.push"` |
+| [Hubspot Tracking](https://developers.hubspot.com/docs/api/events/tracking-code)              | `"_hsq.push"`      |
+| [Intercom](https://developers.intercom.com/installing-intercom/docs/intercom-javascript)      | `"Intercom"`       |
+| [Klaviyo](https://developers.klaviyo.com/en/docs/javascript-api)                              | `"_learnq.push"`       |
