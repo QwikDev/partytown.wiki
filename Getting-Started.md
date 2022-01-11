@@ -4,12 +4,12 @@ What's different from most web development libraries is that Partytown does _not
 
 Below are the install steps:
 
-1. [Install NPM package](https://github.com/BuilderIO/partytown/wiki/Installation#install-npm-package)
-1. [Add Partytown type attribute to Third-Party Scripts](https://github.com/BuilderIO/partytown/wiki/Installation#add-partytown-type-attribute-to-third-party-scripts)
-1. [Add Partytown snippet to the `<head>`](https://github.com/BuilderIO/partytown/wiki/Installation#add-partytown-snippet-to-the-head)
-    1. [React](https://github.com/BuilderIO/partytown/wiki/Installation#react)
-1. [Copy Partytown library files](https://github.com/BuilderIO/partytown/wiki/Installation#copy-partytown-library-files)
-    1. [Webpack](https://github.com/BuilderIO/partytown/wiki/Installation#webpack)
+1. [Install NPM package](https://github.com/BuilderIO/partytown/wiki/Installation#user-content-install-npm-package)
+1. [Add Partytown type attribute to Third-Party Scripts](https://github.com/BuilderIO/partytown/wiki/Installation#user-content-add-partytown-type-attribute-to-third-party-scripts)
+1. [Add Partytown snippet to the `<head>`](https://github.com/BuilderIO/partytown/wiki/Installation#user-content-add-partytown-snippet-to-the-head)
+    1. [React](https://github.com/BuilderIO/partytown/wiki/Installation#user-content-react)
+1. [Copy Partytown library files](https://github.com/BuilderIO/partytown/wiki/Installation#user-content-copy-partytown-library-files)
+    1. [Webpack](https://github.com/BuilderIO/partytown/wiki/Installation#user-content-webpack)
 
 ## Install NPM package
 
