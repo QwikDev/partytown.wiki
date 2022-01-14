@@ -24,7 +24,7 @@ Cross-Origin-Opener-Policy: same-origin
 
 The biggest thing to highlight is that the `Cross-Origin-Embedder-Policy: require-corp` does not allow images, scripts, videos, etc. to be loaded from another origin. For example, when this header is set, any scripts or images to a CDN will no longer work.
 
-However, the [crossorigin](https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/crossorigin) attribute can be used on individual elements, such as `<audio>`, `<img>`, `<link>`, `<script>`, and `<video>`, which allows there requests to go through again and not be blocked.
+However, the [crossorigin](https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/crossorigin) attribute can be used on individual elements, such as `<audio>`, `<img>`, `<link>`, `<script>`, and `<video>`, which allows these requests to go throug and not be blocked.
 
 Below is an example of setting the `crossorigin` attribute on an image:
 
