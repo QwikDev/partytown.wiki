@@ -55,4 +55,4 @@ Below is an example of adding the `type="text/partytown"` attribute to an existi
 
 Data passed between the main thread and web worker must be [serializable](https://en.wikipedia.org/wiki/Serialization). Partytown automatically handles the serializing and deserializing of data passed between threads. The easiest would be primitive values, such as a `string`, `boolean` or `number`. 
 
-More complicated, but Partytown also handles, is passing functions between the threads. Technically the "functions" are not between the two threads, but instead, references to functions are assignd unique IDs, and the opposite thread is able to call it.
+More complicated, but Partytown also handles, is passing functions between the threads. Technically the "functions" are not between the two threads, but instead, references to functions are assigned unique IDs, and the opposite thread is able to call it.
