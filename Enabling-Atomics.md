@@ -1,10 +1,15 @@
-Partytown will use [Atomics](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Atomics) when they're enabled by the browser.
+Partytown will use [Atomics](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Atomics) when they're enabled by the browser. Some of the advantages include:
 
-To enable Atomics communication, the browser's [crossOriginIsolated](https://developer.mozilla.org/en-US/docs/Web/API/crossOriginIsolated) readonly property must be `true`. 
+- 10x faster communication between threads compared to the service-worker requests
+- 5% smaller build file compared to the service-worker build
+- No `proxytown` requests in the network tab
+- Less http requests to initialize the Partytown library
+- Partytown service-worker is no longer used
+- Partytown iframe is no longer added
 
 ## Document Response Headers
 
-To enable [crossOriginIsolated](https://developer.mozilla.org/en-US/docs/Web/API/crossOriginIsolated), the document must have these response headers set:
+To enable Atomics communication, the browser's [crossOriginIsolated](https://developer.mozilla.org/en-US/docs/Web/API/crossOriginIsolated) readonly property should be `true`. The `crossOriginIsolated` property is only set to true, by the browser, when the document includes these http response headers:
 
 ```
 Cross-Origin-Embedder-Policy: require-corp
