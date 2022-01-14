@@ -20,7 +20,7 @@ The biggest thing to highlight is that the `Cross-Origin-Embedder-Policy: requir
 
 However, the [crossorigin](https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/crossorigin) attribute can be used on individual elements, such as `<audio>`, `<img>`, `<link>`, `<script>`, and `<video>`, which allows there requests to go through again and not be blocked.
 
-Below is an example of adding the `crossorigin` attribute to an image:
+Below is an example of setting the `crossorigin` attribute on an image:
 
 ```html
 <img src="https://c.tenor.com/8wBCqZH60U8AAAAC/computer-cat.gif" crossorigin />
