@@ -6,6 +6,8 @@ Partytown will use [Atomics](https://developer.mozilla.org/en-US/docs/Web/JavaSc
 - Less http requests to initialize the Partytown library
 - Partytown service-worker is no longer used
 
+It's important to note that not all browsers support Atomics, and the server hosting the site must be configured with the correct headers. If neither of those are true, then Partytown will fallback to using the service-worker communication layer instead.
+
 ## Document Response Headers
 
 To enable Atomics communication, the browser's [crossOriginIsolated](https://developer.mozilla.org/en-US/docs/Web/API/crossOriginIsolated) readonly property should be `true`. The `crossOriginIsolated` property is only set to true, by the browser, when the document includes these http response headers:
