@@ -5,7 +5,6 @@ Partytown will use [Atomics](https://developer.mozilla.org/en-US/docs/Web/JavaSc
 - No `proxytown` requests in the network tab
 - Less http requests to initialize the Partytown library
 - Partytown service-worker is no longer used
-- Partytown iframe is no longer added
 
 ## Document Response Headers
 
