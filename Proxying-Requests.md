@@ -10,7 +10,7 @@ When added using this traditional script append approach, the script's response 
 
 However, because Partytown requests the scripts within a web worker using [fetch()](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API), then the script's response _requires_ the correct CORS headers.
 
-Many third-party scripts already provide the correct CORS headers, but not all do. For services that do not add the correct headers, then a [reverse proxy](#Reverse-Proxy) must be used in order to provide the CORS headers. 
+Many third-party scripts already provide the correct CORS headers, but not all do. For services that do not add the correct headers, then a [reverse proxy](#Reverse-Proxy) to another domain must be used in order to provide the CORS headers. 
 
 #### CORS Response Header
 
