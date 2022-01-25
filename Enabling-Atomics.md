@@ -32,6 +32,19 @@ Below is an example of setting the `crossorigin` attribute on an image:
 <img src="https://c.tenor.com/8wBCqZH60U8AAAAC/computer-cat.gif" crossorigin />
 ```
 
+## Browser Atomics Support
+
+[Can I Use: Atomics](https://caniuse.com/mdn-javascript_builtins_atomics)
+
+- Desktop:
+  - Chrome 68+ (Jul 2018)
+  - Edge 79+ (Jan 2020)
+  - Firefox 78+ (June 2020)
+  - Safari 15.2+ (Dec 2021)
+- Mobile:
+  - Safari 15.2+ (Dec 2021)
+
+
 ## Additional Resources
 
 - [Making your website "cross-origin isolated" using COOP and COEP](https://web.dev/coop-coep/)
