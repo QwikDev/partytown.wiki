@@ -20,7 +20,7 @@ Access-Control-Allow-Origin: *
 
 ## Configuring URL Proxies
 
-When executed from within Partytown, every URL is resolved by Partytown, which also gives users the ability to inspect and modify any and every URL being resolved. The `resolveUrl()` config can be used to check for a specific URL, and optionally return the proxied URL instead. For example, in the code below we're checking if the URL to be resolved is for Google Analytics, and if so, return a different URL that points to our [reverse proxy](https://en.wikipedia.org/wiki/Reverse_proxy).
+When executed from within Partytown, every URL is resolved by Partytown, which also gives users the ability to inspect and modify any and every URL being resolved. The `resolveUrl()` config can be used to check for a specific URL, and optionally return the proxied URL instead. For example, in the code below we're checking if the URL to be resolved is for Google Analytics, and if so, return a different URL that points to our [reverse proxy](#Reverse-Proxy).
 
 ### React `<Partytown/>` Config Example
 
@@ -36,16 +36,6 @@ When executed from within Partytown, every URL is resolved by Partytown, which a
 />
 ```
 
-## Reverse Proxy
-
-Below are a few examples of [proxies](https://en.wikipedia.org/wiki/Reverse_proxy) that could be used.
-
-- [Apache](https://httpd.apache.org/docs/2.4/howto/reverse_proxy.html)
-- [Cloudflare](https://www.cloudflare.com/learning/cdn/glossary/reverse-proxy/)
-- [NGINX](https://docs.nginx.com/nginx/admin-guide/web-server/reverse-proxy/)
-- [Netlify: Proxy to another service](https://docs.netlify.com/routing/redirects/rewrites-proxies/#proxy-to-another-service)
-- [Vercel: Rewrites](https://vercel.com/docs/cli#project-configuration/rewrites)
-
 ### Vanilla Config Example
 
 ```javascript
@@ -60,3 +50,13 @@ partytown = {
   }
 };
 ```
+
+## Reverse Proxy
+
+Below are a few examples of [reverse proxies](https://en.wikipedia.org/wiki/Reverse_proxy) that could be used.
+
+- [Apache](https://httpd.apache.org/docs/2.4/howto/reverse_proxy.html)
+- [Cloudflare](https://www.cloudflare.com/learning/cdn/glossary/reverse-proxy/)
+- [NGINX](https://docs.nginx.com/nginx/admin-guide/web-server/reverse-proxy/)
+- [Netlify: Proxy to another service](https://docs.netlify.com/routing/redirects/rewrites-proxies/#proxy-to-another-service)
+- [Vercel: Rewrites](https://vercel.com/docs/cli#project-configuration/rewrites)
