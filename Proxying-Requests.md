@@ -28,7 +28,7 @@ When executed from within Partytown, every URL is resolved by Partytown, which a
 <Partytown 
   resolveUrl={(url) => {
     if (url.hostname === 'www.google-analytics.com') {
-      const proxyUrl = new URL('https://my-reverse-proxy.com/');
+      var proxyUrl = new URL('https://my-reverse-proxy.com/');
       proxyUrl.searchParams.append('url', url);
       return proxyUrl;
     }
@@ -42,7 +42,7 @@ When executed from within Partytown, every URL is resolved by Partytown, which a
 partytown = {
   resolveUrl: function(url) {
     if (url.hostname === 'www.google-analytics.com') {
-      const proxyUrl = new URL('https://my-proxy-example.com/');
+      var proxyUrl = new URL('https://my-reverse-proxy.com/');
       proxyUrl.searchParams.append('url', url);
       return proxyUrl;
     }
