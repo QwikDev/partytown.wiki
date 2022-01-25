@@ -36,7 +36,10 @@ When executed from within Partytown, every URL is resolved by Partytown, which a
 />
 ```
 
-Examples of [proxies](https://en.wikipedia.org/wiki/Reverse_proxy):
+## Reverse Proxy
+
+Below are a few examples of [proxies](https://en.wikipedia.org/wiki/Reverse_proxy) that could be used.
+
 - [Apache](https://httpd.apache.org/docs/2.4/howto/reverse_proxy.html)
 - [Cloudflare](https://www.cloudflare.com/learning/cdn/glossary/reverse-proxy/)
 - [NGINX](https://docs.nginx.com/nginx/admin-guide/web-server/reverse-proxy/)
