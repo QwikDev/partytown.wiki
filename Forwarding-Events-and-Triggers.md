@@ -45,6 +45,7 @@ Partytown already comes with a few components for commonly used Services. Please
 
 | Service            | Forward Config     |
 |--------------------|--------------------|
+| [Adobe Launch](https://experienceleague.adobe.com/docs/experience-platform/tags/client-side/satellite-object.html?lang=en)  | `"_satellite.track"` |
 | [Facebook Pixel](https://www.facebook.com/business/help/952192354843755?id=1205376682832142)  | `"fbq"`            |
 | [Freshpaint](https://documentation.freshpaint.io/)                                            | `"freshpaint.addPageviewProperties","freshpaint.identify","freshpaint.track"` |
 | [Google Tag Manager](https://developers.google.com/tag-manager/quickstart)                    | `"dataLayer.push"` |
