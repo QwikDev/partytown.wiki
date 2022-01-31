@@ -8,8 +8,6 @@
   - [Use-Cases](home#use-cases)
 - [How Does It Work?](How-Does-It-Work%3F)
 - [Getting Started](Getting-Started)
-  - [React](Getting-Started#React)
-  - [Webpack](Getting-Started#Webpack)
 - [Configuration](Configuration)
 - [Forwarding Events and Triggers](Forwarding-Events-and-Triggers)
   - [Common Services](Forwarding-Events-and-Triggers#Common-Services)
