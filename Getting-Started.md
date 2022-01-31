@@ -64,19 +64,39 @@ The `/~partytown/` directory should serve the static files found within [@builde
 
 You can also use the [lib config](https://github.com/BuilderIO/partytown/wiki/Configuration) if your site must host these files from a directory other than the default `/~partytown/`.
 
+### Copy Task Command
+
+For convenience, the Partytown CLI provides a `copylib` task. The last argument should be the directory where the Partytown lib files should be copied too. In the example below, the lib files are copying to the directory `public/~partytown`, relative to the current working directory:
+
+```
+partytown copylib public/~partytown
+```
+
+This command can be used before a build script. Below is an example of copying the Partytown lib files before a Nextjs build command, using npm scripts:
+
+```
+{
+  "scripts": {
+    "build": "npm run partytown && next build",
+    "partytown": "partytown copylib public/~partytown"
+  }
+}
+```
+
 ### Webpack
 
 Below is an example of using [Webpack's copy plugin](https://webpack.js.org/plugins/copy-webpack-plugin/) to copy the source `lib` directory found in the [@builder.io/partytown](https://www.npmjs.com/package/@builder.io/partytown) package, to the `public/~partytown/` directory:
 
 ```js
 const CopyPlugin = require('copy-webpack-plugin');
+const partytown = require('@builder.io/partytown/util');
 
 module.exports = {
   plugins: [
     new CopyPlugin({
       patterns: [
         {
-          from: path.join(__dirname, 'node_modules', '@builder.io', 'partytown', 'lib'),
+          from: partytown.libDirPath(),
           to: path.join(__dirname, 'public', '~partytown'),
         },
       ],
