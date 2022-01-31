@@ -68,18 +68,31 @@ You can also use the [lib config](https://github.com/BuilderIO/partytown/wiki/Co
 
 For convenience, the Partytown CLI provides a `copylib` task. The last argument should be the directory where the Partytown lib files should be copied too. In the example below, the lib files are copying to the directory `public/~partytown`, relative to the current working directory:
 
-```
+```bash
 partytown copylib public/~partytown
 ```
 
 This command can be used before a build script. Below is an example of copying the Partytown lib files before a Nextjs build command, using npm scripts:
 
-```
+```json
 {
   "scripts": {
     "build": "npm run partytown && next build",
     "partytown": "partytown copylib public/~partytown"
   }
+}
+```
+
+### Copy Task API
+
+The same code that the `partytown copylib` task uses, is also exposed as an API and can be imported by any NodeJS script. Below is an example of importing the `@builder.io/partytown/utils` API and copying the lib files to the given directory. Both examples of an ESM import or CommonJS require should work:
+
+```js
+import { copyLibFiles } from 'builder.io/partytown/utils'; // ESM import
+// const { copyLibFiles } = require('builder.io/partytown/utils'); // CommonJS require
+
+async function myBuildTask() {
+  await copyLibFiles('path/to/public/~partytown');
 }
 ```
 
