@@ -6,7 +6,7 @@ script.url = 'http://some-third-party-script.com/tracking.js';
 document.head.appendChild(script);
 ```
 
-When the script element is appended to the `<head>` using this traditional approach, the script's response *does not* require [Cross-Origin Resource Sharing (CORS)](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS) headers.
+When the `<script>` element is appended to the `<head>` using this traditional approach, the script's response *does not* require [Cross-Origin Resource Sharing (CORS)](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS) headers.
 
 However, because Partytown requests the scripts within a web worker using [fetch()](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API), then the script's response _requires_ the correct CORS headers.
 
